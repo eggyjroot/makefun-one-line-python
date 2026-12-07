@@ -1,1 +1,1 @@
-import re;print(sum(map(int,re.findall(r'-?\d+',open(0).read()))))
+print('\n'.join(''.join(' .:-=+*#%@'[((z:=0j,sum(abs(z:=z*z+complex(x/30,y/15))<=2 for _ in range(9)))[1])]for x in range(-70,30))for y in range(-15,16)))

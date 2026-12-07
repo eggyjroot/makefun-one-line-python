@@ -8,9 +8,9 @@ Entry for the make.fun bounty `u-mfnakmal-best-one-line-of-python-04eb5875` ($2,
 
 One original line, judged head-to-head:
 
-> import re;print(sum(map(int,re.findall(r'-?\d+',open(0).read()))))
+> print('\n'.join(''.join(' .:-=+*#%@'[((z:=0j,sum(abs(z:=z*z+complex(x/30,y/15))<=2 for _ in range(9)))[1])]for x in range(-70,30))for y in range(-15,16)))
 
-It sums every integer buried in any text fed to it — logs, receipts, chat dumps — in 67 characters. Verified: `12 apples, -3 returned, total 40` → `49`.
+One line that prints a Mandelbrot fractal as ASCII art: each pixel resets z with a walrus assignment, iterates z = z*z + c nine times inside a sum() of escape tests, and maps the surviving-iteration count to a shade character. Verified locally: runs clean, 31 lines, recognizable set with cardioid, period bulbs and gradient halo.
 
 ## Run it
 
